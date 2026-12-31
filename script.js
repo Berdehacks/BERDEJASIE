@@ -1,6 +1,6 @@
 // NÚMEROS DE LA EMPRESA: 52 + 10 dígitos, sin espacios ni signos.
-const WHATSAPP = "+526144241103";
-const TELEFONO = "+526142170868";
+const WHATSAPP = "526144241103";
+const TELEFONO = "526142170868";
 
 const links = document.querySelectorAll(".wa");
 const setLink = (a) =>
