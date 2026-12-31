@@ -69,3 +69,13 @@ figcaption h3{margin-bottom:4px}
 footer .btn{margin:8px 12px 0 0}
 [hidden]{display:none!important}
 .photo{height:auto}
+
+/* Phones: show the main photo right after the title */
+@media (max-width: 631px) {
+  .hero .grid { display: flex; flex-direction: column; align-items: flex-start; gap: 0; }
+  .hero .grid > div { display: contents; }
+  .hero .grid > div > * { order: 3; }
+  .hero .grid > div > .eyebrow,
+  .hero .grid > div > h1 { order: 1; }
+  .hero .grid > .photo { order: 2; margin-top: 20px; }
+}
