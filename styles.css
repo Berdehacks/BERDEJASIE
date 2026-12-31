@@ -57,3 +57,15 @@ header nav a{margin:0;font-size:.8rem;padding:4px 0}
 section{padding:44px 0}
 }
 body.industrial{padding-bottom:0}
+.eyebrow{font-weight:700;font-size:1rem!important;margin:0 0 10px!important}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3rem)}
+a.second{color:#fff}
+figcaption h3{margin-bottom:4px}
+.row .btn{margin-top:12px}
+.fix{padding:88px 0}
+.steps{list-style:decimal-leading-zero inside}
+.grid.top{align-items:start}
+.narrow{max-width:65ch}
+footer .btn{margin:8px 12px 0 0}
+[hidden]{display:none!important}
+.photo{height:auto}
